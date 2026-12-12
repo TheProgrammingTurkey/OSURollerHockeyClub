@@ -27,6 +27,23 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Check Supabase environment
+        run: |
+          if [ -z "$VITE_SUPABASE_URL" ]; then
+            echo "Supabase URL is MISSING"
+          else
+            echo "Supabase URL is PRESENT"
+          fi
+          if [ -z "$VITE_SUPABASE_PUBLISHABLE_KEY" ]; then
+            echo "Supabase key is MISSING"
+          else
+            echo "Supabase key is PRESENT"
+          fi
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+
+          
       - name: Build
         run: npm run build
         env:
