@@ -97,7 +97,7 @@ body{
 .homeScreenImage{
     position: absolute;
     z-index: -1;
-    width: min(20vw, 25vh);
+    width: min(30vw, 35vh);
     border: 5px solid #333;
     border-radius: 10%;
 }
@@ -293,6 +293,7 @@ p{
 @media (max-width: 1000px) {
     .homeScreenImage{
         width: min(16vw, 25vh);
+        border-width: 2px;
     }
     #teamContainer{
         grid-template-columns: 1fr;
