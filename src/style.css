@@ -12,6 +12,11 @@ body{
     font-family: "Roboto", sans-serif;
     overflow-x: hidden;
 }
+#root{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
 #navbar{
     height: 75px;
     background-color: #333;
