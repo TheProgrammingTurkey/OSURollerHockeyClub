@@ -35,8 +35,8 @@ export default function Home() {
                 course of the season. We will also travel to Nationals if we qualify, which may be held anywhere in 
                 the US. <br /><br />
 
-                If you are interested in joining the club, please fill out the interest form on our website, and we 
-                will reach out to you with more information. We look forward to seeing you on the rink!</p>
+                If you are interested in joining the club, please fill out the <a className="leagueLink" href="https://forms.gle/GN5RjpzFffmVYsweA" target="_blank">interest form </a> 
+                on our website, and we will reach out to you with more information. We look forward to seeing you on the rink!</p>
             </div>
         </main>
     )
