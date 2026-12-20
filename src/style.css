@@ -337,7 +337,7 @@ p{
     .player img{
         height: auto;
         aspect-ratio: 1;
-        object-fit: contain;
+        object-fit: cover;
     }
     .playerInfo div{
         padding: 6px;
